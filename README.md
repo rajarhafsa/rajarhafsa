@@ -1,4 +1,22 @@
-## Hi there, I'm Hafsa 👋
+Hi, I'm Hafsa 👋
+
+Student developer learning Python, networking, and digital security.
+
+🎯 About Me
+
+• Currently learning Python, Cybersecurity fundamentals, and Computer Networking
+• Turning concepts from my coursework and study notes into simple, working Python projects
+
+
+🧰 Tools & Technologies
+
+• Languages: Python (Beginner)
+• Tools: VS Code, Git, GitHub.
+
+📫 Connect With Me
+
+• Email: rajarhafsa@icloud.com
+
 
 <!--
 **rajarhafsa/rajarhafsa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
