@@ -1,4 +1,4 @@
-##*Hi there, I’m Hafsa* 👋
+#Hi there, I’m Hafsa👋
 
 # 💫 About Me:
 I’m a student and beginner developer exploring Python, Networking, and Cybersecurity. I enjoy building practical projects and documenting what I learn along the way.
