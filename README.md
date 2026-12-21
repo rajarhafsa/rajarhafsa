@@ -7,6 +7,10 @@ I’m a student and beginner developer exploring Python, Networking, and Cyberse
 
 # 💻 Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+
+### 📜 Certifications
+* **MATLAB Onramp** – *MathWorks* ([View Certificate](./certificates/matlab-certificate.pdf.))
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=Rajarhafsa&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Rajarhafsa&theme=dark&hide_border=true)<br/>
